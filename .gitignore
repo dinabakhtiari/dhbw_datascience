@@ -4,3 +4,6 @@ cats_and_dogs_small/
 *.jpg
 venv/
 .ipynb_checkpoints/
+
+*.csv
+Practice8/*.csv
